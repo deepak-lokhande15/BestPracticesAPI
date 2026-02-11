@@ -1,0 +1,6 @@
+@BestPracticesAPI_HostAddress = http://localhost:5217
+
+GET {{BestPracticesAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
